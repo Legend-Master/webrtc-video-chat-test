@@ -17,10 +17,13 @@
                 "firebase.json"
             ],
             "schema": {
-                "$ref": "https://github.com/firebase/firebase-tools/raw/master/schema/firebase-config.json",
+                "$ref": "https://raw.githubusercontent.com/firebase/firebase-tools/refs/heads/main/schema/firebase-config.json",
             }
         }
     ],
+    "json.schemaDownload.trustedDomains": {
+        "https://raw.githubusercontent.com/firebase/firebase-tools/refs/heads/main/schema/firebase-config.json": true,
+    },
     "css.lint.validProperties": [
         "app-region",
     ],
