@@ -2,7 +2,6 @@
 	"compilerOptions": {
 		// Basically from Matt Pocock's https://www.totaltypescript.com/tsconfig-cheat-sheet
 
-		"esModuleInterop": true,
 		"skipLibCheck": true,
 		"target": "ES2022",
 		"allowJs": true,

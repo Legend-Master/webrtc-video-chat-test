@@ -397,20 +397,3 @@ declare global {
 		'custom-video': CustomVideo
 	}
 }
-
-declare global {
-	interface ScreenOrientation {
-		/** [MDN Reference](https://developer.mozilla.org/docs/Web/API/ScreenOrientation/lock) */
-		lock: (
-			orientation:
-				| 'any'
-				| 'natural'
-				| 'landscape'
-				| 'portrait'
-				| 'portrait-primary'
-				| 'portrait-secondary'
-				| 'landscape-primary'
-				| 'landscape-secondary'
-		) => Promise<void>
-	}
-}
